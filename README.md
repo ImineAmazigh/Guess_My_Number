@@ -1,21 +1,27 @@
 # Guess My Number
 
-A simple "Guess My Number" console game where the player tries to guess a randomly chosen number within a limited number of attempts. This repository contains the game implementation and supporting files.
+A small interactive "Guess My Number" web game built with HTML, CSS and JavaScript. The game runs in the browser and challenges the player to guess a randomly chosen secret number by entering guesses and following the hints.
+
+This repository contains the browser implementation used for learning and practice. Credit: built while following the JavaScript course by Jonas Schmedtmann.
+
+---
 
 ## Features
 
-- Single-player number guessing game
-- Configurable range and attempts (if supported in the implementation)
-- Friendly console prompts and replay option
+- Simple, responsive web UI (HTML/CSS/JavaScript)
+- Enter guesses and receive feedback: "Too high", "Too low", or "Correct"
+- Track score and highscore across rounds
+- Reset/restart game without reloading the page
 
-## How to play
+## Technologies
 
-1. Run the game program.
-2. The program will choose a secret number within a range.
-3. Enter guesses. The program will tell you if your guess is too low, too high, or correct.
-4. Keep guessing until you find the number or run out of attempts.
+- HTML
+- CSS
+- JavaScript (vanilla)
 
-## Installation
+According to the repository language statistics, the project is composed primarily of CSS, JavaScript, and HTML.
+
+## How to run
 
 1. Clone this repository:
 
@@ -24,34 +30,47 @@ git clone https://github.com/ImineAmazigh/Guess_My_Number.git
 cd Guess_My_Number
 ```
 
-2. (Optional) If the project uses Python, create a virtual environment and install dependencies:
+2. Open the game in your browser:
+
+- Open `index.html` directly in your browser, or
+- Serve the folder with a simple HTTP server (recommended for some browsers):
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate  # On Windows use .venv\Scripts\activate
-pip install -r requirements.txt  # if requirements.txt exists
+# Python 3
+python -m http.server 8000
+# then open http://localhost:8000 in your browser
 ```
 
-## Usage
+3. Play: enter a guess and press the check button (or Enter). The UI will guide you whether your guess is too low, too high, or correct.
 
-Run the main game script. Replace `guess_my_number.py` below with the actual script filename if different:
+## File structure (typical)
 
-```bash
-python guess_my_number.py
-```
+- `index.html` — main page
+- `style.css` — styles for the game
+- `script.js` — game logic and interactivity
+- `assets/` — images or other static assets (if present)
 
-If the repository contains other language implementations (JavaScript, Java, etc.), follow the language-specific run instructions.
+If your filenames differ, open the repository root to find the actual file names.
+
+## Customize
+
+- Change the range or starting score by editing the relevant variables in `script.js`.
+- Update styles in `style.css` to change the look and layout.
 
 ## Contributing
 
-Contributions are welcome — open an issue or submit a pull request with improvements, bug fixes, or new features.
+Improvements, bug fixes, and enhancements are welcome. Please open an issue to discuss larger changes, or submit a pull request with a clear description of what you changed and why.
+
+## Credit
+
+This project and its implementation were created while following the JavaScript course by Jonas Schmedtmann. Thank you to the course for the guidance and exercises that inspired this project.
 
 ## License
 
-This project is provided under the terms of the repository's LICENSE file.
+See the repository's `LICENSE` file for license details. If no license file is present, treat this project as all rights reserved and contact the repository owner for permission before reusing the code.
 
 ---
 
 If you'd like, I can also:
-- Inspect the repository to detect the actual main script filename and update the Usage section accordingly.
-- Add a CONTRIBUTING.md or example screenshots.
+- Update the README with screenshots or a live demo link
+- Inspect the repository and update the Usage section with the exact entry filenames
