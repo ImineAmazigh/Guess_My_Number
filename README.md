@@ -68,9 +68,3 @@ This project and its implementation were created while following the JavaScript 
 ## License
 
 See the repository's `LICENSE` file for license details. If no license file is present, treat this project as all rights reserved and contact the repository owner for permission before reusing the code.
-
----
-
-If you'd like, I can also:
-- Update the README with screenshots or a live demo link
-- Inspect the repository and update the Usage section with the exact entry filenames
